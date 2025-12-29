@@ -1,0 +1,17 @@
+{
+  "name": "uae-cars-scraper",
+  "version": "1.0.0",
+  "description": "Scraper for Dubai Cars website",
+  "main": "scraper.js",
+  "scripts": {
+    "start": "node scraper.js",
+    "test": "node scraper.js --test",
+    "summary": "node summary.js"
+  },
+  "keywords": ["scraper", "cars", "dubai"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "puppeteer": "^24.0.0"
+  }
+}
